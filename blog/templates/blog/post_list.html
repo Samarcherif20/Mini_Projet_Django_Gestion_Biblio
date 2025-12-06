@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Liste des posts</title>
+</head>
+<body>
+<h1>Liste des posts</h1>
+<ul>
+{% for post in posts %}
+<li>
+<a href="{% url 'post_detail' post.id %}">{{ post.title }}</a>
+<p>Publié par {{ post.author }} le {{ post.published_date }}</p>
+</li>
+{% empty %}
+
+3
+DSI21 2024-2025
+<li>Aucun post disponible.</li>
+{% endfor %}
+</ul>
+</body>
+</html>

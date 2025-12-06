@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>{{ post.title }}</title>
+</head>
+<body>
+<h1>{{ post.title }}</h1>
+<p>Publié par {{ post.author }} le {{ post.published_date }}</p>
+<div>{{ post.content }}</div>
+<a href="{% url 'post_list' %}">Retour à la liste des posts</a>
+</body>
+</html>
